@@ -103,11 +103,12 @@ Spectral rulesets for the provider's contracts.
 
 - [Bloomberg News — jsonschema rules](https://apis.io/rules/bloomberg-news/bloomberg-news-jsonschema-spectral-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Bloomberg News Domain Security](https://apis.io/security/bloomberg-news/bloomberg-news-domain-security/)
+- [Bloomberg News Vulnerability Disclosure](https://apis.io/security/bloomberg-news/bloomberg-news-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -135,24 +136,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://bloomberg.github.io/blpapi-docs/)
 - [Support](https://www.bloomberg.com/professional/support/)
 - [Blog](https://www.bloomberg.com/company/stories/category/tech-at-bloomberg/)
+- [Security](https://www.bloomberg.com/responsible-disclosure)
 - [Terms of service](https://www.bloomberg.com/notices/tos/)
 - [Privacy policy](https://www.bloomberg.com/notices/)
 - [GitHub](https://github.com/bloomberg)
 
 ## API Evangelist rating
 
-**Kin Score 33.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 38.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
-| Contract quality | 10.7 |
+| Discoverability | 73.2 |
+| Contract quality | 12.7 |
 | Contract governance | 9.8 |
-| Operational transparency | 10.5 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 57.1 |
-| Access clarity | 46.1 |
+| Access clarity | 51.1 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 14.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -160,7 +162,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -171,12 +173,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 28.7** — Securities & Market Data
+**Regulatory alignment 34.3** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bloomberg-news/](https://apis.io/providers/bloomberg-news/).
 
